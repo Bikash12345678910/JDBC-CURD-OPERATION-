@@ -1,14 +1,3 @@
-//import FirstPackage.Employee;
-//import repository.EmployeeRepository;
-//
-//public class App {
-//    public static void main(String[] args) {
-//        EmployeeRepository employeeRepository=new EmployeeRepository();
-//        employeeRepository.save(new Employee(1,"bikash",78907));
-//
-//
-//    }
-//}
 import FirstPackage.Employee;
 import service.EmployeeService;
 
